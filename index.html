@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FitPro Gym — Elite Training</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loader"></div>
+
+<!-- ========== NAVBAR ========== -->
+<nav id="navbar" class="navbar fixed w-full z-50 px-6 md:px-20 py-5 flex justify-between items-center">
+  <h1 class="text-3xl font-extrabold logo">FITPRO</h1>
+
+  <div class="hidden md:flex space-x-10 navlinks">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#programs">Programs</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <button class="btn">Join Now</button>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section id="home" class="hero min-h-screen relative grid md:grid-cols-2 gap-14 px-6 md:px-20 pt-36 items-center fade overflow-hidden">
+
+  <!-- ✅ Animated Grid Background -->
+  <div class="grid-bg"></div>
+
+  <!-- ✅ Vertical Brand Strip -->
+  <div class="brand-strip">FITPRO</div>
+
+  <!-- ✅ Glow Orbs -->
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+
+  <!-- ✅ TEXT -->
+  <div class="relative z-10">
+    <h1 class="hero-title">
+      <span class="line">BUILD</span>
+      <span class="line neon-word">POWER</span><br>
+      <span class="line muted">NOT EXCUSES</span>
+    </h1>
+
+    <p class="hero-desc">
+      Elite transformation for next-gen athletes. Designed for strength, speed & dominance.
+    </p>
+
+    <div class="mt-12 flex gap-6 flex-wrap">
+      <button class="btn">Start Now</button>
+      <button class="ghost">▶ Watch Video</button>
+    </div>
+
+    <!-- ✅ MINI STATS -->
+    <div class="hero-stats">
+      <div><strong>12K+</strong><span>Members</span></div>
+      <div><strong>98%</strong><span>Results</span></div>
+      <div><strong>24/7</strong><span>Access</span></div>
+    </div>
+  </div>
+
+  <!-- ✅ IMAGE -->
+  <div class="relative z-10 hero-img-wrap">
+    <span class="light-sweep"></span>
+    <img class="rounded-[40px] hero-img"
+      src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1" alt="">
+  </div>
+
+</section>
+
+<!-- ========== FEATURES ========== -->
+<section id="features" class="features-section fade px-6 md:px-20 py-36 text-center relative overflow-hidden">
+
+  <div class="features-bg-grid"></div>
+
+  <h2 class="features-title">
+    Why Choose FitPro
+  </h2>
+  <p class="features-subtitle">
+    Built for elite performance, engineered for domination.
+  </p>
+
+  <div class="features-grid">
+
+    <div class="feature-card premium">
+      <div class="card-glow"></div>
+      <div class="icon">⚡</div>
+      <h3>Smart AI Programs</h3>
+      <p>Auto-adaptive workouts that evolve with your strength, speed & endurance.</p>
+      <div class="card-line"></div>
+    </div>
+
+    <div class="feature-card premium">
+      <div class="card-glow"></div>
+      <div class="icon">🔥</div>
+      <h3>Fat Burn Tracker</h3>
+      <p>Live calorie tracking, metabolic rate analysis & body-fat intelligence.</p>
+      <div class="card-line"></div>
+    </div>
+
+    <div class="feature-card premium">
+      <div class="card-glow"></div>
+      <div class="icon">💪</div>
+      <h3>Hormonal Strength</h3>
+      <p>Scientifically balanced training to increase testosterone & recovery speed.</p>
+      <div class="card-line"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== FLIP PROGRAMS ========== -->
+<section id="programs" class="fade px-6 md:px-20 py-32 programs-section">
+
+  <h2 class="programs-title">Elite <span>Programs</span></h2>
+  <p class="programs-subtitle">Engineered systems designed for maximum body transformation.</p>
+
+  <div class="programs-grid">
+
+    <!-- CARD 1 -->
+    <div class="program-flip">
+      <div class="program-inner">
+
+        <div class="program-front">
+          <span class="program-badge">PRO</span>
+          <h3>Personal Training</h3>
+          <p>1-on-1 Coaching</p>
+        </div>
+
+        <div class="program-back">
+          <h3>Personal Training</h3>
+          <ul>
+            <li>✔ Custom Workout Plans</li>
+            <li>✔ Live Performance Tracking</li>
+            <li>✔ Recovery Optimization</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="program-flip">
+      <div class="program-inner">
+
+        <div class="program-front">
+          <span class="program-badge elite">ELITE</span>
+          <h3>Strength Training</h3>
+          <p>Power + Hypertrophy</p>
+        </div>
+
+        <div class="program-back">
+          <h3>Strength Training</h3>
+          <ul>
+            <li>✔ Progressive Overload</li>
+            <li>✔ Power Cycles</li>
+            <li>✔ Muscle Density Growth</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="program-flip">
+      <div class="program-inner">
+
+        <div class="program-front">
+          <span class="program-badge max">MAX</span>
+          <h3>Fat Loss System</h3>
+          <p>HIIT + Hormone Diet</p>
+        </div>
+
+        <div class="program-back">
+          <h3>Fat Loss System</h3>
+          <ul>
+            <li>✔ High Intensity Cardio</li>
+            <li>✔ Metabolic Conditioning</li>
+            <li>✔ Rapid Fat Shredding</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ========== STATS ========== -->
+<section class="diamond-stats fade px-6 md:px-20 py-40">
+
+  <div class="diamond-grid">
+
+    <div class="diamond-card">
+      <span class="diamond-line"></span>
+      <h2 class="counter" data-target="91000">0</h2>
+      <p>Elite Clients</p>
+    </div>
+
+    <div class="diamond-card">
+      <span class="diamond-line"></span>
+      <h2 class="counter" data-target="84000">0</h2>
+      <p>Power Workouts</p>
+    </div>
+
+    <div class="diamond-card">
+      <span class="diamond-line"></span>
+      <h2 class="counter" data-target="42">0</h2>
+      <p>Pro Programs</p>
+    </div>
+
+    <div class="diamond-card">
+      <span class="diamond-line"></span>
+      <h2 class="counter" data-target="49">0</h2>
+      <p>5★ Rating</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ========== TRAINERS ========== -->
+<section id="trainers" class="fade px-6 md:px-20 py-28 bg-[#0d0d0d]">
+  <h2 class="text-4xl font-bold text-center mb-20">Elite Trainers</h2>
+
+  <div class="grid md:grid-cols-3 gap-10">
+
+    <div class="trainer-card">
+      <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883" alt="">
+      <h3>Alex</h3>
+      <p>Strength Coach</p>
+      <span class="sweep"></span>
+    </div>
+
+    <div class="trainer-card focus">
+      <img src="./images/Exercite-se.jpeg" alt="">
+      <h3>Sarah</h3>
+      <p>Cardio Specialist</p>
+      <span class="sweep"></span>
+    </div>
+
+    <div class="trainer-card">
+      <img src="./images/Men Portrait _ First Smoothie.jpeg" alt="">
+      <h3>Mike</h3>
+      <p>Nutrition Expert</p>
+      <span class="sweep"></span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ========== PRICING ========== -->
+<section id="pricing" class="fade px-6 md:px-20 py-28">
+  <h2 class="text-4xl font-bold text-center mb-20">Membership Plans</h2>
+
+  <div class="grid md:grid-cols-3 gap-10 items-center">
+
+    <div class="price-card">
+      <h3>Basic</h3>
+      <h2>$19</h2>
+      <p>Gym Access</p>
+      <button class="btn">Choose Plan</button>
+    </div>
+
+    <div class="price-card focus">
+      <h3>Pro</h3>
+      <h2>$39</h2>
+      <p>Gym + Trainer</p>
+      <button class="btn">Choose Plan</button>
+    </div>
+
+    <div class="price-card">
+      <h3>Elite</h3>
+      <h2>$59</h2>
+      <p>All Access</p>
+      <button class="btn">Choose Plan</button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ========== SPONSORS ========== -->
+<!-- ========== PREMIUM SPONSORS ========== -->
+<section class="sponsors-section fade">
+  <div class="sponsor-track">
+    
+    <div class="sponsor-row">
+      <span>NIKE</span>
+      <span>ADIDAS</span>
+      <span>GYMSHARK</span>
+      <span>REEBOK</span>
+      <span>UNDER ARMOUR</span>
+      <span>PUMA</span>
+    </div>
+
+    <div class="sponsor-row clone">
+      <span>NIKE</span>
+      <span>ADIDAS</span>
+      <span>GYMSHARK</span>
+      <span>REEBOK</span>
+      <span>UNDER ARMOUR</span>
+      <span>PUMA</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== PREMIUM TRANSFORMATION GALLERY ========== -->
+<section class="premium-gallery fade px-6 md:px-20 py-32 text-center">
+
+  <h2 class="gallery-title">Real <span>Transformations</span></h2>
+  <p class="gallery-subtitle">Real people. Real results. Elite fitness evolution.</p>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-card">
+      <span class="shine"></span>
+      <img src="https://images.unsplash.com/photo-1599058918144-1ffabb6ab9a0" alt="">
+      <div class="gallery-overlay">
+        <h3>8 Weeks</h3>
+        <p>Fat Loss Program</p>
+      </div>
+    </div>
+
+    <div class="gallery-card focus">
+      <span class="shine"></span>
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48" alt="">
+      <div class="gallery-overlay">
+        <h3>12 Weeks</h3>
+        <p>Muscle Build</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <span class="shine"></span>
+      <img src="./images/Just Fit!!.jpeg" alt="">
+      <div class="gallery-overlay">
+        <h3>6 Weeks</h3>
+        <p>Shred Challenge</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ========== BMI CALCULATOR ========== -->
+<section id="bmi" class="bmi-premium fade">
+
+  <div class="bmi-grid">
+
+    <!-- LEFT IMAGE -->
+    <div class="bmi-image">
+      <img src="./images/“Boost Your Endurance with Battle Rope Workouts”.jpeg" alt="">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="bmi-card">
+      <h2>Body BMI Check</h2>
+      <p>Track your fitness with precision</p>
+
+      <input type="number" id="height" placeholder="Height (cm)">
+      <input type="number" id="weight" placeholder="Weight (kg)">
+
+      <button onclick="calcBMI()" class="bmi-btn">Calculate BMI</button>
+
+      <div id="bmiResult" class="bmi-output">—</div>
+    </div>
+
+  </div>
+</section>
+
+<section id="testimonials" class="testi-premium fade">
+
+  <h2 class="testi-title">What Our Clients Say</h2>
+
+  <div class="testi-wrapper">
+
+    <div class="testi-card active">
+      <p class="testi-text">“Best transformation of my life. I feel stronger, faster, and more confident than ever.”</p>
+      <h4>Ali Khan</h4>
+      <span>5★ Elite Member</span>
+    </div>
+
+    <div class="testi-card">
+      <p class="testi-text">“Elite trainers, luxury environment, and insane results within months.”</p>
+      <h4>Sarah Ahmed</h4>
+      <span>5★ Pro Member</span>
+    </div>
+
+    <div class="testi-card">
+      <p class="testi-text">“Worth every penny. This gym completely changed my lifestyle.”</p>
+      <h4>Hamza Noor</h4>
+      <span>5★ Elite Member</span>
+    </div>
+
+  </div>
+
+  <!-- DOTS -->
+  <div class="testi-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+</section>
+
+<!-- ========== FAQ ========== -->
+<section id="faq" class="faq-premium fade">
+
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+
+  <div class="faq-box">
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Is FitPro beginner friendly?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Yes! Our programs are designed for beginners, intermediates, and elite athletes.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you provide diet & nutrition plans?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Yes, every member gets a personalized meal & nutrition plan.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Are female trainers available?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Yes! We have certified female trainers for personal & group sessions.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How fast will I see results?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Most members see visible results within the first 4 to 6 weeks.
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ========== NEWSLETTER ========== -->
+<section class="fade px-6 md:px-20 py-24 text-center newsletter-mini">
+  <h2 class="text-3xl font-bold mb-4">Free Fitness Tips</h2>
+  <p class="text-gray-400 mb-8">Weekly workout hacks & diet secrets.</p>
+
+  <form id="newsletterForm" class="newsletter-row">
+    <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+    <button class="btn">Subscribe</button>
+  </form>
+</section>  
+
+
+
+<!-- ========== CONTACT CTA ========== -->
+<section id="contact" class="fade text-center py-28 px-6 contact-mini">
+  <h2 class="text-4xl font-bold mb-4">Train Like A Beast</h2>
+  <p class="text-gray-400 mb-8">Join the elite transformation club.</p>
+  <button class="btn text-lg">Get Membership</button>
+</section>
+
+
+
+<footer class="fade px-6 md:px-20 py-20 footer-mini">
+
+  <div class="footer-grid">
+
+    <!-- BRAND -->
+    <div>
+      <h3 class="text-3xl font-bold neon mb-3">FITPRO</h3>
+      <p class="text-gray-400 text-sm">Elite Fitness Club for champions.</p>
+    </div>
+
+    <!-- PROGRAMS -->
+    <div>
+      <h4>Programs</h4>
+      <p>Strength Training</p>
+      <p>Fat Loss</p>
+      <p>Hybrid Fitness</p>
+    </div>
+
+    <!-- SUPPORT -->
+    <div>
+      <h4>Support</h4>
+      <p>Elite Trainers</p>
+      <p>Membership Plans</p>
+      <p>Customer Care</p>
+    </div>
+
+    <!-- CONTACT -->
+    <div>
+      <h4>Contact</h4>
+      <p>fitpro@gmail.com</p>
+      <p>+92 300 0000000</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 FitPro Gym — All Rights Reserved
+  </div>
+
+</footer>
+
+
+<button onclick="topFunction()" id="topBtn">↑</button>
+
+
+
+
+
+<script src="app.js"></script>
+</body>
+</html>
