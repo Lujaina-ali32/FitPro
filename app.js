@@ -6,21 +6,15 @@ menuBtn.addEventListener("click", () => {
   mobileNav.classList.toggle("active");
 });
 
-/* ✅ Close on link click */
 document.querySelectorAll(".mLink").forEach(link => {
   link.addEventListener("click", () => {
     mobileNav.classList.remove("active");
   });
 });
 
-/* ✅ Navbar shrink */
 window.addEventListener("scroll", () => {
   navbar.classList.toggle("shrink", window.scrollY > 80);
 },{ passive:true });
-
-// ===============================
-// ✅ SOFT SCROLL REVEAL (NOT FLASHY)
-// ===============================
 const faders = document.querySelectorAll('.fade');
 
 const observer = new IntersectionObserver(entries => {
@@ -35,9 +29,6 @@ const observer = new IntersectionObserver(entries => {
 faders.forEach(el => observer.observe(el));
 
 
-// ===============================
-// ✅ COUNTER (SMOOTH + SLOWER)
-// ===============================
 const counters = document.querySelectorAll('.counter');
 
 const counterObserver = new IntersectionObserver(entries => {
@@ -66,20 +57,11 @@ const counterObserver = new IntersectionObserver(entries => {
 counters.forEach(c => counterObserver.observe(c));
 
 
-
-
-
-// ===============================
-// ✅ BACK TO TOP
-// ===============================
 function topFunction(){
   window.scrollTo({ top:0, behavior:"smooth" });
 }
 
 
-// ===============================
-// ✅ MAGNETIC BUTTON (VERY SOFT)
-// ===============================
 document.querySelectorAll(".btn").forEach(btn=>{
   btn.addEventListener("mousemove", e=>{
     const rect = btn.getBoundingClientRect();
@@ -93,11 +75,6 @@ document.querySelectorAll(".btn").forEach(btn=>{
     btn.style.transform = "translate(0,0)";
   });
 });
-
-
-// ===============================
-// ✅ BMI SAFE CALC
-// ===============================
 function calcBMI(){
   let h = document.getElementById("height").value / 100;
   let w = document.getElementById("weight").value;
@@ -119,10 +96,6 @@ function calcBMI(){
   out.innerText = bmi + " — " + type;
 }
 
-
-// ===============================
-// ✅ TESTIMONIAL (FADE ONLY)
-// ===============================
 let testIndex = 0;
 const testiCards = document.querySelectorAll(".testi-card");
 const dots = document.querySelectorAll(".dot");
@@ -136,10 +109,6 @@ setInterval(() => {
   dots[testIndex].classList.add("active");
 }, 4500);
 
-
-// ===============================
-// ✅ FAQ (CLEAN ACCORDION)
-// ===============================
 document.querySelectorAll(".faq-question").forEach(btn => {
   btn.addEventListener("click", () => {
     const item = btn.parentElement;
@@ -160,14 +129,12 @@ document.querySelectorAll(".faq-question").forEach(btn => {
   });
 });
 document.getElementById("newsletterForm").addEventListener("submit", function(e){
-  e.preventDefault(); // ✅ Page refresh band
+  e.preventDefault();
 
   const emailInput = document.getElementById("newsletterEmail");
 
-  // ✅ Input clear
   emailInput.value = "";
 
-  // ✅ Smooth scroll to HOME section
   document.getElementById("home").scrollIntoView({
     behavior: "smooth"
   });
