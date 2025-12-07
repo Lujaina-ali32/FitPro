@@ -1,3 +1,23 @@
+const menuBtn = document.getElementById("menuBtn");
+const mobileNav = document.getElementById("mobileNav");
+const navbar = document.getElementById("navbar");
+
+menuBtn.addEventListener("click", () => {
+  mobileNav.classList.toggle("active");
+});
+
+/* ✅ Close on link click */
+document.querySelectorAll(".mLink").forEach(link => {
+  link.addEventListener("click", () => {
+    mobileNav.classList.remove("active");
+  });
+});
+
+/* ✅ Navbar shrink */
+window.addEventListener("scroll", () => {
+  navbar.classList.toggle("shrink", window.scrollY > 80);
+},{ passive:true });
+
 // ===============================
 // ✅ SOFT SCROLL REVEAL (NOT FLASHY)
 // ===============================
@@ -46,16 +66,7 @@ const counterObserver = new IntersectionObserver(entries => {
 counters.forEach(c => counterObserver.observe(c));
 
 
-// ===============================
-// ✅ NAVBAR SHRINK (SMOOTH)
-// ===============================
-const navbar = document.getElementById("navbar");
-const topBtn = document.getElementById("topBtn");
 
-window.addEventListener("scroll", () => {
-  navbar.classList.toggle("shrink", window.scrollY > 60);
-  topBtn.classList.toggle("show", window.scrollY > 300);
-},{ passive:true });
 
 
 // ===============================
@@ -161,3 +172,11 @@ document.getElementById("newsletterForm").addEventListener("submit", function(e)
     behavior: "smooth"
   });
 });
+
+
+  document.querySelectorAll(".program-flip").forEach(card => {
+    card.addEventListener("click", () => {
+      card.classList.toggle("active");
+    });
+  });
+

@@ -11,22 +11,36 @@
 
 <body>
 
-<div id="loader"></div>
+<div id="loader"></div><nav id="navbar" class="navbar">
+  <div class="nav-wrap">
 
-<!-- ========== NAVBAR ========== -->
-<nav id="navbar" class="navbar fixed w-full z-50 px-6 md:px-20 py-5 flex justify-between items-center">
-  <h1 class="text-3xl font-extrabold logo">FITPRO</h1>
+    <h1 class="logo">FITPRO</h1>
 
-  <div class="hidden md:flex space-x-10 navlinks">
-    <a href="#home">Home</a>
-    <a href="#features">Features</a>
-    <a href="#programs">Programs</a>
-    <a href="#trainers">Trainers</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#contact">Contact</a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#programs">Programs</a>
+      <a href="#trainers">Trainers</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <button class="btn desktop-btn">Join Now</button>
+
+    <div id="menuBtn" class="menu-btn">☰</div>
   </div>
 
-  <button class="btn">Join Now</button>
+  <!-- MOBILE MENU -->
+  <div id="mobileNav" class="mobile-nav">
+    <a href="#home" class="mLink">Home</a>
+    <a href="#features" class="mLink">Features</a>
+    <a href="#programs" class="mLink">Programs</a>
+    <a href="#trainers" class="mLink">Trainers</a>
+    <a href="#pricing" class="mLink">Pricing</a>
+    <a href="#contact" class="mLink">Contact</a>
+
+    <button class="btn mt-6">Join Now</button>
+  </div>
 </nav>
 
 <!-- ========== HERO ========== -->
@@ -120,7 +134,7 @@
 <!-- ========== FLIP PROGRAMS ========== -->
 <section id="programs" class="fade px-6 md:px-20 py-32 programs-section">
 
-  <h2 class="programs-title">Elite <span>Programs</span></h2>
+  <h2 class="programs-title">Elite Programs</h2>
   <p class="programs-subtitle">Engineered systems designed for maximum body transformation.</p>
 
   <div class="programs-grid">
